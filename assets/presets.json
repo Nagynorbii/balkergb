@@ -1,0 +1,146 @@
+[
+	{
+		"name":"Soft Rainbow",
+		"data":{"version":5,"colors":[{"hex":"#FF4B4B","pos":0},{"hex":"#FF8B2D","pos":14.286},{"hex":"#FFD031","pos":28.571},{"hex":"#DCFF39","pos":42.857},{"hex":"#6DFF45","pos":57.143},{"hex":"#3BFFC7","pos":71.429},{"hex":"#58D0FF","pos":85.714},{"hex":"#5489FF","pos":100}]}
+	},
+	{
+		"name":"Blue Sky",
+		"data":{"version":5,"colors":[{"hex":"#6179DD","pos":0},{"hex":"#7754F4","pos":33.333},{"hex":"#1FA4D7","pos":66.667},{"hex":"#5BE3EB","pos":100}]}
+	},
+	{
+		"name":"Zenith",
+		"data":{"version":5,"colors":[{"hex":"#00FFCC","pos":0},{"hex":"#26FFB2","pos":20},{"hex":"#4DFF99","pos":40},{"hex":"#73FF80","pos":60},{"hex":"#99FF66","pos":80},{"hex":"#BFFF4D","pos":100}],"baseFormatting":{"bold":"true"}}
+	},
+	{
+		"name":"White-Cyan",
+		"data":{"version":5,"colors":[{"hex":"#C8CCCE","pos":0},{"hex":"#00A19B","pos":50},{"hex":"#C8CCCE","pos":100}],"baseFormatting":{"bold":"true"}}
+	},
+	{
+		"name":"Chocolate",
+		"data":{"version":5,"colors":[{"hex":"#C4BBAF","pos":0},{"hex":"#A5978B","pos":25},{"hex":"#5C4742","pos":50},{"hex":"#8D5B4C","pos":75},{"hex":"#5A2A27","pos":100}],"baseFormatting":{"bold":"true","italic":"true"}}
+	},
+	{
+		"name":"Portal Gradient",
+		"data":{"version":5,"colors":[{"hex":"#ff9a00","pos":0},{"hex":"#ff5d00","pos":49},{"hex":"#0065ff","pos":51},{"hex":"#00a2ff","pos":100}]}
+	},
+	{
+		"name":"Creeper",
+		"data":{"version":5,"colors":[{"hex":"#004500","pos":0},{"hex":"#609e60","pos":25},{"hex":"#89e189","pos":50},{"hex":"#0f800f","pos":75},{"hex":"#0db50d","pos":100}],"baseFormatting":{"bold":"true"}}
+	},
+	{
+		"name":"Burning Angel",
+		"data":{"version":5,"colors":[{"hex":"#1F1F1F","pos":0},{"hex":"#131313","pos":8.333},{"hex":"#770000","pos":16.667},{"hex":"#891105","pos":25},{"hex":"#9C2209","pos":33.333},{"hex":"#AE330E","pos":41.667},{"hex":"#C04413","pos":50},{"hex":"#D35517","pos":58.333},{"hex":"#BD571C","pos":66.667},{"hex":"#95491C","pos":75},{"hex":"#131313","pos":83.333},{"hex":"#1C1B1B","pos":91.667},{"hex":"#101010","pos":100}],"disperse":"true"}
+	},
+	{
+		"name":"Desert Breeze",
+		"data":{"version":5,"colors":[{"hex":"#FFE4D5","pos":0},{"hex":"#FFD3BA","pos":12.5},{"hex":"#FFCEB4","pos":25},{"hex":"#FFB5A3","pos":37.448},{"hex":"#DFAA9E","pos":50},{"hex":"#ffb4a2","pos":62.5},{"hex":"#DF9FA2","pos":75},{"hex":"#C38587","pos":86.753},{"hex":"#A1686A","pos":99.253}]}
+	},
+	{
+		"name":"Sunrise Boulevard",
+		"data":{"version":5,"colors":[{"hex":"#FC8EAC","pos":0},{"hex":"#7FFFD4","pos":50},{"hex":"#FF5C00","pos":100}]}
+	},
+	{
+		"name":"Galatic",
+		"data":{"version":5,"colors":[{"hex":"#78C2DE","pos":0},{"hex":"#a18cd1","pos":52.560763888888886},{"hex":"#fbc2eb","pos":100}]}
+	},
+	{
+		"name":"Spotify",
+		"data":{"version":5,"colors":[{"hex":"#38B379","pos":0},{"hex":"#7FF5BF","pos":25},{"hex":"#3CD67B","pos":50},{"hex":"#9BFD6F","pos":75},{"hex":"#37BA45","pos":100}],"disperse":"true"}
+	},
+	{
+		"name":"Guardian",
+		"data":{"version":5,"colors":[{"hex":"#008D7C","pos":0},{"hex":"#00FFC1","pos":50},{"hex":"#83F5FF","pos":100}]}
+	},
+	{
+		"name":"Peach",
+		"data":{"version":5,"colors":[{"hex":"#FFE5B4","pos":0},{"hex":"#FFD1BA","pos":25},{"hex":"#FFC6A5","pos":50},{"hex":"#FFB7B2","pos":75},{"hex":"#FFDAC1","pos":100}]}
+	},
+	{
+		"name":"Firewater",
+		"data":{"version":5,"colors":[{"hex":"#FF5300","pos":2.170138888888889},{"hex":"#99709D","pos":46.35416666666667},{"hex":"#4498DB","pos":68.75}],"baseFormatting":{"bold":"true"}}
+	},
+	{
+		"name":"Oxidizing",
+		"data":{"version":5,"colors":[{"hex":"#E17F00","pos":21.180555555555554},{"hex":"#04B784","pos":100}],"baseFormatting":{"bold":"true"}}
+	},
+	{
+		"name":"Valentine",
+		"data":{"version":5,"colors":[{"hex":"#d60000","pos":0},{"hex":"#ff2644","pos":19.737},{"hex":"#ff257e","pos":39.286},{"hex":"#ffc5e6","pos":77.444},{"hex":"#ffffff","pos":100}],"baseFormatting":{"bold":"true"}}
+	},
+	{
+		"name":"Frost",
+		"data":{"version":5,"colors":[{"hex":"#61C6EE","pos":0},{"hex":"#A3DEFF","pos":50},{"hex":"#61C6EE","pos":100}]}
+	},
+	{
+		"name":"Tropical Mango",
+		"data":{"version":5,"colors":[{"hex":"#FF7272","pos":0},{"hex":"#FFC976","pos":100}]}
+	},
+	{
+		"name":"Winter",
+		"data":{"version":5,"colors":[{"hex":"#3DE3FF","pos":0},{"hex":"#0093FF","pos":25},{"hex":"#FFFFFF","pos":50},{"hex":"#81E4FF","pos":75},{"hex":"#0093FF","pos":100}]}
+	},
+	{
+		"name":"Transgender Flag",
+		"data":{"version":5,"colors":[{"hex":"#5bcefa","pos":25},{"hex":"#f5a9b8","pos":0},{"hex":"#FFFFFF","pos":50},{"hex":"#f5a9b8","pos":75},{"hex":"#5bcefa","pos":100}]}
+	},
+	{
+		"name":"Christmas",
+		"data":{"version":5,"colors":[{"hex":"#e33e43","pos":0},{"hex":"#af1f24","pos":25},{"hex":"#1b3d20","pos":50},{"hex":"#558450","pos":75},{"hex":"#3b3935","pos":100}],"baseFormatting":{"bold":"true","italic":"true","underline":"true"}}
+	},
+	{
+		"name":"Radioactive",
+		"data":{"version":5,"colors":[{"hex":"#20FF00","pos":0},{"hex":"#18C000","pos":25},{"hex":"#0E7300","pos":50},{"hex":"#18C000","pos":75},{"hex":"#20FF00","pos":100}],"baseFormatting":{"bold":"true"}}
+	},
+	{
+		"name":"Dragonfruit",
+		"data":{"version":5,"colors":[{"hex":"#FF1B53","pos":0},{"hex":"#FF9797","pos":25},{"hex":"#FFD4D4","pos":50},{"hex":"#FF9797","pos":75},{"hex":"#FF1B53","pos":100}],"baseFormatting":{"bold":"true"}}
+	},
+	{
+		"name":"Blaze",
+		"data":{"version":5,"colors":[{"hex":"#FFDF00","pos":0},{"hex":"#F37721","pos":33.333333333333336},{"hex":"#FF1515","pos":66.66666666666667},{"hex":"#6C0000","pos":100}],"baseFormatting":{"bold":"true","italic":"true"}}
+	},
+	{
+		"name":"Amethyst",
+		"data":{"version":5,"colors":[{"hex":"#D638CD","pos":0},{"hex":"#A879CB","pos":100}],"baseFormatting":{"bold":"true","italic":"true","underline":"true"}}
+	},
+	{
+		"name":"Crystal",
+		"data":{"version":5,"colors":[{"hex":"#A84EDE","pos":0},{"hex":"#2A0562","pos":100}],"baseFormatting":{"bold":"true"}}
+	},
+	{
+		"name":"Orange",
+		"data":{"version":5,"colors":[{"hex":"#ff8800","pos":0},{"hex":"#ffe5ca","pos":100}],"baseFormatting":{"bold":"true","italic":"true","underline":"true"}}
+	},
+	{
+		"name":"Hot Water",
+		"data":{"version":5,"colors":[{"hex":"#FF5757","pos":0},{"hex":"#DE64AF","pos":25},{"hex":"#5E89D7","pos":50},{"hex":"#DE64AF","pos":75},{"hex":"#FF5757","pos":100}],"baseFormatting":{"bold":"true"}}
+	},
+	{
+		"name":"Gold",
+		"data":{"version":5,"colors":[{"hex":"#FEBA17","pos":0},{"hex":"#FFF085","pos":100}]}
+	},
+	{
+		"name":"Dawning Sun",
+		"data":{"version":5,"colors":[{"hex":"#FD9A00","pos":0},{"hex":"#EFFF00","pos":100}]}
+	},
+	{
+		"name":"Nether",
+		"data":{"version":5,"colors":[{"hex":"#C41111","pos":0},{"hex":"#A22222","pos":100}],"baseFormatting":{"bold":"true"}}
+	},
+	{
+		"name":"Ocean",
+		"data":{"version":5,"colors":[{"hex":"#3b28cc","pos":0},{"hex":"#3f8efc","pos":50},{"hex":"#add7f6","pos":100}],"baseFormatting":{"bold":"true"}}
+	},
+	{
+		"name":"Sea Theme",
+		"data":{"version":5,"colors":[{"hex":"#83B3D8","pos":0},{"hex":"#AA5BD9","pos":50},{"hex":"#83b3d8","pos":100}],"baseFormatting":{"bold":"true"}}
+	},
+	{
+		"name":"Grand Theft",
+		"data":{"version":5,"colors":[{"hex":"#FFE385","pos":0},{"hex":"#FF4993","pos":100}],"baseFormatting":{"underline":"true"}}
+	},
+	{
+		"name":"Deep Ocean",
+		"data":{"version":5,"colors":[{"hex":"#13547a","pos":0},{"hex":"#80d0c7","pos":100}],"baseFormatting":{"bold":"true"}}
+	}
+]
