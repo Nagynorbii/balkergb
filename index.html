@@ -324,6 +324,7 @@
 			element.onerror = reject;
 			document.head.appendChild(element);
 		}))).then(()=>{
+			document.dispatchEvent(new Event("DOMContentLoaded"));
 			document.querySelector("#preloader")?.remove();
 			document.querySelector("#preloaderScript")?.remove();
 		});
