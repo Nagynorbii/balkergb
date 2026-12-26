@@ -98,8 +98,23 @@ html {
 	-webkit-user-select: text;
 	-ms-user-select: text;
 	user-select: text;
-} inline-block;
 }
+
+.tooltip {
+	pointer-events: none;
+	width: fit-content;
+}
+.tooltip .tooltip-inner {
+	white-space: pre;
+	max-width: none;
+}
+.tooltip .tooltip-arrow {
+	display: none;
+}
+.tooltip.left {margin-left:3px;}
+.tooltip.right {margin-left:-3px;}
+.tooltip.top {margin-top:3px;}
+.tooltip.bottom {margin-top:-3px;}
 
 /* --- Output --- */
 #output {
@@ -541,6 +556,6 @@ html {
 	white-space: nowrap;
 	border: 0;
 }
-rgb:not([parsed]) {
+rgb:not([parsed]):not([data-text]) {
 	font-size: 0;
 }
